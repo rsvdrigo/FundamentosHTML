@@ -1,0 +1,160 @@
+* {
+    font-family: Roboto, sans-serif;
+}
+
+body {
+
+    line-height: 1.6;
+    margin: 0;
+    padding: 50px;
+    color: #333;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+
+h2,
+h3 {
+    color: #000000;
+    border-bottom: 2px solid #5184bb;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 1.8em;
+}
+
+h3 {
+    font-size: 1.5em;
+}
+
+
+ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+
+p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+
+blockquote {
+    background-color: #e9ecef;
+    border-left: 5px solid #007bff;
+    padding: 10px 20px;
+    margin: 0 0 20px 0;
+    font-style: italic;
+}
+
+
+mark {
+    background-color: #ffff00;
+    color: #000;
+}
+
+
+.botao-link {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+    margin: 5px;
+}
+
+.botao-link:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.botao-link:active {
+    background-color: #004494;
+    transform: scale(0.95);
+}
+
+
+img {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 10px 0;
+}
+
+#index {
+    display: flex;
+    justify-content: center;
+}
+
+#container-img {
+    display: flex;
+    justify-content: center;
+    height: 420px;
+
+}
+
+.container-rod {
+
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    resize: vertical;
+    height: 150px;
+}
+
+.form-group button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.form-group button:hover {
+    background-color: #0056b3;
+}
